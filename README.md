@@ -6,7 +6,7 @@
 
 手机连上 ESP32 建立的 Wi‑Fi 热点后，在浏览器打开控制页面。网页通过 HTTP 发送动作指令，ESP32 解析指令后，由步态逻辑协调关节目标位置，再通过 PWM 驱动舵机。网页还会定时读取当前动作和前方距离，方便观察指令是否执行。
 
-![从浏览器指令到关节动作示意图](docs/diagrams/diagram-1.png)
+<a href="docs/diagrams/diagram-1.png"><img src="docs/diagrams/diagram-1.png" alt="从浏览器指令到关节动作示意图" width="740"></a>
 
 项目采用 HTTP 请求和状态轮询，浏览器端只需处理发指令、读状态两件事。ESP32 的 Soft‑AP 和 LEDC 分别为浏览器直连和舵机 PWM 输出提供支持。
 
